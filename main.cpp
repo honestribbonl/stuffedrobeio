@@ -15,30 +15,18 @@ void integer_power() {
     (void)power;
 }
 
-void alternate_sum() {
-    int acc = 0;
-    for (int i = 1; i <= 12; ++i) {
-        if (i % 2 == 0) acc += i; else acc -= i;
-    }
-    (void)acc;
-}
-
-void absolute_diff() {
-    int a = 41, b = 90;
-    int diff = (a > b) ? (a - b) : (b - a);
-    (void)diff;
-}
-
 extern "C" int noble_thicket();
-extern "C" void bright_summit();
-extern "C" void lucid_meadow();
+extern "C" void misty_lantern();
+extern "C" void placid_haven();
+extern "C" void quiet_kite();
+extern "C" void lunar_signal();
 
 int main() {
     xor_checksum();
     integer_power();
-    alternate_sum();
-    absolute_diff();
-    bright_summit();
-    lucid_meadow();
+    misty_lantern();
+    placid_haven();
+    quiet_kite();
+    lunar_signal();
     return noble_thicket();
 }
